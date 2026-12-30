@@ -1,0 +1,40 @@
+# Write one answer after each =, and save the file. For example:  a = commit
+
+[00.01]
+a = 
+b = 
+c = 
+d = 
+e = 
+f = 
+
+[00.04]
+a = 
+b = 
+c = 
+d = 
+e = 
+
+[00.06]
+a = 
+b = 
+c = 
+d = 
+e = 
+
+[01.01]
+a = 
+b = 
+c = 
+d = 
+e = 
+f = 
+g = 
+
+[01.05]
+a = 
+b = 
+c = 
+d = 
+e = 
+f = 
